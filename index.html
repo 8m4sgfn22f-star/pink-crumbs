@@ -1,0 +1,241 @@
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pink Crumbs by Nyza Nicole</title>
+</head>
+
+<body bgcolor="#FCE4EC">
+
+<h1 align="center"><font color="#C2185B">PINK CRUMBS</font></h1>
+<h2 align="center">Soft, Sweet & Pink!</h2>
+<p align="center"><i>Homemade cookies by Nyza Nicole</i></p>
+<hr>
+
+<p align="center">
+<a href="#home">Home</a> |
+<a href="#menu">Menu</a> |
+<a href="#order">Order Form</a>
+</p>
+<hr>
+
+<!-- HOME -->
+<div id="home">
+<h2 align="center"><font color="#880E4F">💖 HOME - About The Owner 💖</font></h2>
+<p align="center"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" width="320" height="220" alt="Pink Crumbs Cookies"></p>
+<p align="center"><font color="#AD1457" size="5"><b>Freshly Baked Everyday by Nyza!</b></font></p>
+
+<div style="background:#F8BBD0; padding:20px; border-radius:15px;">
+<h3 align="center">Hi! I'm Your Baker!</h3>
+<p align="center"><b>Name:</b> Nyza Nicole</p>
+<p align="center"><b>Shop:</b> Pink Crumbs</p>
+<p align="center"><b>Location:</b> Imus, Cavite</p>
+<p>Hi! Ako si <b>Nyza Nicole</b>, yung owner at baker ng <b>Pink Crumbs</b>. Mahilig ako sa cookies simula bata pa ako. Nagsimula ako mag-bake sa bahay lang, tapos sabi ng friends ko <i>"ang sarap, benta mo na!"</i> Kaya ayun, nag-start na ako ng small business ko.</p>
+<p>Gusto ko yung cookies ko <u>malambot sa loob, crispy sa labas, hindi tinipid sa chocolate</u>.</p>
+<ul>
+  <li>Pink kasi favorite color ko!</li>
+  <li>Homemade at fresh lagi - ₱65 lang starting price</li>
+  <li>Perfect pang gift, pang baon, pang merienda</li>
+</ul>
+</div>
+</div>
+
+<br><hr><br>
+
+<!-- MENU -->
+<div id="menu">
+<h2 align="center"><font color="#880E4F">🍪 MENU 🍪</font></h2>
+<p align="center"><font color="#D81B60" size="5"><b>PINK SALE! Buy 3 Get 1 Free!</b></font></p>
+
+<ol>
+  <li>Classic Choco Chip - ₱65 <button onclick="addToCart('Classic Choco Chip', 65)">Add to Cart</button></li>
+  <li>Red Velvet Crinkle - ₱75 <button onclick="addToCart('Red Velvet Crinkle', 75)">Add to Cart</button></li>
+  <li>Double Fudge Brownie - ₱85 <button onclick="addToCart('Double Fudge Brownie', 85)">Add to Cart</button></li>
+</ol>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%" bgcolor="#FFFFFF">
+<tr bgcolor="#F48FB1"><th>Cookie</th><th>Price</th><th>Order</th></tr>
+<tr><td>Classic Choco Chip</td><td>₱65</td><td><button onclick="addToCart('Classic Choco Chip', 65)">Add to Cart</button></td></tr>
+<tr bgcolor="#FCE4EC"><td>Red Velvet Crinkle</td><td>₱75</td><td><button onclick="addToCart('Red Velvet Crinkle', 75)">Add to Cart</button></td></tr>
+<tr><td>Double Fudge Brownie</td><td>₱85</td><td><button onclick="addToCart('Double Fudge Brownie', 85)">Add to Cart</button></td></tr>
+<tr bgcolor="#FCE4EC"><td>Matcha White Choco</td><td>₱85</td><td><button onclick="addToCart('Matcha White Choco', 85)">Add to Cart</button></td></tr>
+<tr><td>Oreo Cheesecake</td><td>₱95</td><td><button onclick="addToCart('Oreo Cheesecake', 95)">Add to Cart</button></td></tr>
+<tr bgcolor="#FCE4EC"><td>S'mores Cookie</td><td>₱95</td><td><button onclick="addToCart('Smores Cookie', 95)">Add to Cart</button></td></tr>
+<tr><td><b>Box of 6 Assorted</b></td><td><b>₱380</b></td><td><button onclick="addToCart('Box of 6', 380)">Add to Cart</button></td></tr>
+<tr bgcolor="#FCE4EC"><td><b>Box of 12 Assorted</b></td><td><b>₱720</b></td><td><button onclick="addToCart('Box of 12', 720)">Add to Cart</button></td></tr>
+</table>
+
+<br>
+<h3>📸 Cookie Pics</h3>
+<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400" width="250" height="160" alt="Choco Chip Cookie">
+<p><b>Classic Choco Chip - ₱65</b> <button onclick="addToCart('Classic Choco Chip', 65)">Add to Cart</button></p>
+<img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400" width="250" height="160" alt="Red Velvet Cookie">
+<p><b>Red Velvet Crinkle - ₱75</b> <button onclick="addToCart('Red Velvet Crinkle', 75)">Add to Cart</button></p>
+</div>
+
+<br><hr><br>
+
+<!-- ORDER FORM - BAGO NA! -->
+<div id="order">
+<h2 align="center"><font color="#880E4F">🧺 ORDER FORM 🧺</font></h2>
+<p align="center"><i>Fill up mo lahat para ma-deliver ni Nyza!</i></p>
+
+<p align="center"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400" width="280" height="180" alt="Freshly Baked"></p>
+
+<div style="background:#F8BBD0; padding:15px; border-radius:12px;">
+<h3>Your Cart - <span id="cartCount">0 items</span></h3>
+<div id="cart">Walang laman pa - mag Add to Cart ka muna sa Menu!</div>
+<h3>Subtotal: ₱<span id="total">0</span></h3>
+<p>Delivery Fee: ₱<span id="delivery">0</span></p>
+<h3>Grand Total: ₱<span id="grand">0</span></h3>
+<button onclick="clearCart()">Clear Cart</button>
+</div>
+
+<br>
+
+<h3>📋 Order Detail Table</h3>
+<table border="1" cellpadding="10" cellspacing="0" width="100%" bgcolor="#FFFFFF">
+<tr bgcolor="#F48FB1"><th>Cookie</th><th>Price</th><th>Qty</th><th>Total</th><th>Action</th></tr>
+<tbody id="orderTable"><tr><td colspan="5" align="center">Walang order pa</td></tr></tbody>
+<tr bgcolor="#F8BBD0"><td><b>GRAND TOTAL</b></td><td></td><td id="totalQty">0</td><td><b>₱<span id="grand2">0</span></b></td><td></td></tr>
+</table>
+
+<br>
+
+<!-- BAGONG ORDER FORM - NUMBER, LOCATION, GMAIL -->
+<div style="background:#FFFFFF; padding:20px; border-radius:15px;">
+<h3>👤 Order Form - Fill Up Mo Dito</h3>
+<form onsubmit="return checkout(event)">
+
+  <p><b>1. Full Name:</b></p>
+  <input type="text" id="custName" placeholder="Ex: Juan Dela Cruz" required><br><br>
+
+  <p><b>2. Phone Number:</b></p>
+  <input type="text" id="custPhone" placeholder="Ex: 0912-345-6789" required><br><br>
+
+  <p><b>3. Gmail / Email:</b></p>
+  <input type="email" id="custGmail" placeholder="Ex: juan@gmail.com" required><br><br>
+
+  <p><b>4. Location / Complete Address:</b></p>
+  <input type="text" id="custLocation" placeholder="Ex: Blk 5 Lot 10, Lancaster, Imus, Cavite" required><br><br>
+
+  <p><b>5. Landmark / Note:</b></p>
+  <input type="text" id="custNote" placeholder="Ex: Malapit sa gate, pink na bahay"><br><br>
+
+  <p><b>6. Payment Method:</b></p>
+  <input type="radio" name="pay" value="Cash on Delivery" checked> Cash on Delivery<br>
+  <input type="radio" name="pay" value="GCash"> GCash<br>
+  <input type="radio" name="pay" value="Pick Up"> Pick Up<br><br>
+
+  <p><b>7. Delivery Time:</b></p>
+  <input type="radio" name="time" value="Morning" checked> Morning<br>
+  <input type="radio" name="time" value="Afternoon"> Afternoon<br>
+  <input type="radio" name="time" value="Evening"> Evening<br><br>
+
+  <input type="submit" value="Confirm Order!">
+
+</form>
+
+<div id="thankyou"></div>
+</div>
+
+<br>
+<h3>How We Bake!</h3>
+<video width="320" height="240" controls>
+  <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+</video>
+<br>
+<h3>Find Us Here</h3>
+<iframe src="https://www.google.com/maps?q=Imus+Cavite&output=embed" width="300" height="200"></iframe>
+</div>
+
+<br><br>
+<p align="center"><a href="#home">⬆ Back to Top</a></p>
+<p><b>Thank you for supporting Pink Crumbs by Nyza Nicole!</b></p>
+
+<script>
+let cart = {};
+function addToCart(name, price){
+  if(cart[name]) cart[name].qty++;
+  else cart[name] = {price: price, qty: 1};
+  updateCart();
+  document.getElementById("order").scrollIntoView();
+}
+function changeQty(name, change){
+  cart[name].qty += change;
+  if(cart[name].qty <= 0) delete cart[name];
+  updateCart();
+}
+function removeItem(name){ delete cart[name]; updateCart(); }
+function clearCart(){ cart = {}; updateCart(); document.getElementById("thankyou").innerHTML=""; }
+function updateCart(){
+  let total=0, totalQty=0, html="", tableHtml="";
+  for(let name in cart){
+    let item=cart[name]; let itemTotal=item.price*item.qty;
+    total+=itemTotal; totalQty+=item.qty;
+    html+=`<p>🍪 <b>${name}</b> - ₱${item.price} x ${item.qty} = ₱${itemTotal} <button onclick="changeQty('${name}',-1)">-</button> <button onclick="changeQty('${name}',1)">+</button> <button onclick="removeItem('${name}')">Remove</button></p>`;
+    tableHtml+=`<tr><td>${name}</td><td>₱${item.price}</td><td>${item.qty}</td><td>₱${itemTotal}</td><td><button onclick="removeItem('${name}')">X</button></td></tr>`;
+  }
+  if(totalQty==0){
+    document.getElementById("cart").innerHTML="Walang laman pa - mag Add to Cart ka muna sa Menu!";
+    document.getElementById("orderTable").innerHTML=`<tr><td colspan="5" align="center">Walang order pa</td></tr>`;
+  } else {
+    document.getElementById("cart").innerHTML=html;
+    document.getElementById("orderTable").innerHTML=tableHtml;
+  }
+  let delivery = totalQty>0 ? 30 : 0;
+  let grand = total + delivery;
+  document.getElementById("cartCount").innerText=totalQty+" items";
+  document.getElementById("total").innerText=total;
+  document.getElementById("delivery").innerText=delivery;
+  document.getElementById("grand").innerText=grand;
+  document.getElementById("grand2").innerText=grand;
+  document.getElementById("totalQty").innerText=totalQty;
+}
+function checkout(e){
+  e.preventDefault();
+  let totalQty=document.getElementById("totalQty").innerText;
+  if(totalQty=="0") return alert("Walang laman cart mo! Mag Add to Cart ka muna.");
+  let name=document.getElementById("custName").value;
+  let phone=document.getElementById("custPhone").value;
+  let gmail=document.getElementById("custGmail").value;
+  let loc=document.getElementById("custLocation").value;
+  let note=document.getElementById("custNote").value;
+  let pay=document.querySelector('input[name="pay"]:checked').value;
+  let time=document.querySelector('input[name="time"]:checked').value;
+  let grand=document.getElementById("grand").innerText;
+  let summary="";
+  for(let n in cart){ summary+=`<p>🍪 ${n} x ${cart[n].qty} = ₱${cart[n].price*cart[n].qty}</p>`; }
+  document.getElementById("thankyou").innerHTML=`
+    <div style="background:#FCE4EC; padding:15px; border-radius:10px; margin-top:15px;">
+    <h3>✅ Order Confirmed! Thank you, ${name}!</h3>
+    ${summary}
+    <hr>
+    <p><b>Name:</b> ${name}</p>
+    <p><b>Phone Number:</b> ${phone}</p>
+    <p><b>Gmail:</b> ${gmail}</p>
+    <p><b>Location:</b> ${loc}</p>
+    <p><b>Note / Landmark:</b> ${note || "Wala"}</p>
+    <p><b>Payment:</b> ${pay}</p>
+    <p><b>Delivery Time:</b> ${time}</p>
+    <p><b>Grand Total: ₱${grand}</b></p>
+    <p>Ihahanda na ni Nyza yung cookies mo!</p>
+    </div>`;
+  cart={}; updateCart();
+  return false;
+}
+updateCart();
+</script>
+
+</body>
+</html>
